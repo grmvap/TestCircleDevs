@@ -1,4 +1,4 @@
-package com.example.testcircledevs;
+package com.example.testcircledevs.controller;
 
 import com.example.testcircledevs.dto.ReaderDto;
 import io.restassured.http.ContentType;
