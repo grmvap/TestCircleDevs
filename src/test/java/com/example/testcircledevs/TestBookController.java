@@ -1,7 +1,6 @@
 package com.example.testcircledevs;
 
 import com.example.testcircledevs.dto.BookDto;
-import com.example.testcircledevs.facade.inter.BookFacade;
 import io.restassured.http.ContentType;
 import org.junit.jupiter.api.Test;
 
@@ -12,8 +11,6 @@ import static io.restassured.RestAssured.given;
 import static org.hamcrest.Matchers.equalTo;
 
 public class TestBookController {
-
-    BookFacade bookService;
 
     private final static String BASE_URL = "http://localhost:8080/api/books";
 

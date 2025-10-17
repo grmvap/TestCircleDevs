@@ -2,7 +2,6 @@ package com.example.testcircledevs.facade.impl;
 
 import com.example.testcircledevs.dto.*;
 import com.example.testcircledevs.facade.inter.BookFacade;
-import com.example.testcircledevs.mapper.AuthorMapper;
 import com.example.testcircledevs.mapper.BookMapper;
 import com.example.testcircledevs.model.*;
 import com.example.testcircledevs.service.inter.BookService;
@@ -17,7 +16,6 @@ public class BookFacadeImpl implements BookFacade {
 
     private final BookService bookService;
     private final BookMapper bookMapper;
-    private final AuthorMapper authorMapper;
 
     @Override
     public BookDto create(BookDto bookDto) {
